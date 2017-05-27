@@ -4,6 +4,7 @@
 ### Citrus Centric
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
+* [Martinez](https://github.com/kag0/cole-st-cookbook/wiki/Martinez)
 # Duos and Trios
 ### Liqueur Centric
 # Champagne
