@@ -8,4 +8,4 @@ Food
   * [Dessert](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#dessert)
 
 Drinks
-* [Coctails](https://github.com/kag0/cole-st-cookbook/wiki/Coctails)
+* [Cocktails](https://github.com/kag0/cole-st-cookbook/wiki/Coctails)
