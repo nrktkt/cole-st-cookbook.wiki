@@ -10,7 +10,8 @@
 # Champagne
 ### Also sparkling wine (Italy can come too)
 # Highballs, Collinses, and Fizzes
-### <booze> and <carbonated not booze>
+### - booze - and - carbonated not booze -
+* [Long Island Iced Tea](https://github.com/kag0/cole-st-cookbook/wiki/Long-Island-Iced-Tea)
 # Juleps and Smashes
 ### Minty, Ice-y Booze
 # Hot
