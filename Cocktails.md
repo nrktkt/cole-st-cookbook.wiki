@@ -1,8 +1,8 @@
 # Ancestrals
 ### Spirit, Sugar, Bitters, Water
-* [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
 # Sours
 ### Citrus Centric
+* [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
 * [Martinez](https://github.com/kag0/cole-st-cookbook/wiki/Martinez)
