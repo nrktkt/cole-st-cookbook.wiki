@@ -1,11 +1,10 @@
 Food  
 * [Dinner](https://github.com/kag0/cole-st-cookbook/wiki/Dinner)
-  * [Aperitivo](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#aperitivo)
-  * [Starter](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#starter)
-  * [Entrée](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#entr%C3%A9e)
-  * [Side](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#side)
+  * [Outside](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#outside)
+  * [Before](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#before)
+  * [With](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#with)
   * [Main](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#main)
-  * [Dessert](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#dessert)
+  * [After](https://github.com/kag0/cole-st-cookbook/wiki/Dinner#after)
 
 Drinks
 * [Cocktails](https://github.com/kag0/cole-st-cookbook/wiki/Cocktails)
