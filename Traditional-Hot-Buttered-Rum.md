@@ -5,6 +5,6 @@
     * nutmeg
     * allspice
 * Splash of vanilla extract
-* 3/4 cup of boiling water
+* 3/4 cup of boiling water (add more to taste)
 
 Stir, serve with rain or snow.
