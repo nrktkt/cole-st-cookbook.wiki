@@ -17,7 +17,7 @@
 # Juleps and Smashes
 ### Minty, Ice-y Booze
 # Hot
-
+* [Hot Buttered Rum](https://github.com/kag0/cole-st-cookbook/wiki/Traditional-Hot-Buttered-Rum)
 # Flips and Nogs
 ### The Yolk Too
 # Pousse
