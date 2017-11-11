@@ -15,3 +15,19 @@
 > Enjoy! I have used this recipe since your Dad was born.  
 Love,  
 Grandma
+
+## BUT WHAT IF IT HAD BACON
+
+To make Nathaniel's sweet and savoury variant of this classic all you need is:
+
+* Some bacon
+
+---
+alter the above recipe as follows:
+
+-3. Make a bacon weave  
+-2. Put bacon weave in oven for a bit (don't let it get cooked, just so it's slightly juicy)  
+-1. Chop a handful of remaining bacon and fry it until it's cooked, but just barely  
+1.1. Sprinkle chopped bacon in with apples and sugar cinnamon mix  
+3.5. Place bacon weave on top of crumb topping (it's ok if it hangs over the edge since it will shrink, but put some foil down to catch drips)  
+4.1. Ensure top bacon is cooked, if crust or crumb topping starts to burn then you didn't pre-bake the weave long enough
