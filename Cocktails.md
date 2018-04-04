@@ -16,6 +16,7 @@
 * [Long Island Iced Tea](https://github.com/kag0/cole-st-cookbook/wiki/Long-Island-Iced-Tea)
 # Juleps and Smashes
 ### Minty, Ice-y Booze
+* [Citrus Marmalade Mule](https://github.com/kag0/cole-st-cookbook/wiki/Citrus-Marmalade-Mule)
 # Hot
 * [Hot Buttered Rum](https://github.com/kag0/cole-st-cookbook/wiki/Traditional-Hot-Buttered-Rum)
 # Flips and Nogs
