@@ -3,10 +3,10 @@
 # Before
 # With
 # Main
-* [The Crunchwrap Supreme](../The-Crunchwrap-Supreme)
-* [Honey Curried Chicken](../Honey-Curried-Chicken)
-* [Shepherd's Pie](../Shepherd's-Pie)
-* [Tacos for the Mob](../Tacos-for-the-Mob)
-* [Toad in the Hole](../Toad-in-the-Hole)
+* [The Crunchwrap Supreme](The-Crunchwrap-Supreme)
+* [Honey Curried Chicken](Honey-Curried-Chicken)
+* [Shepherd's Pie](Shepherd's-Pie)
+* [Tacos for the Mob](Tacos-for-the-Mob)
+* [Toad in the Hole](Toad-in-the-Hole)
 # After
-* [Apple Pie](../Grand-Fischer-Apple-Crumb-Pie)
+* [Apple Pie](Grand-Fischer-Apple-Crumb-Pie)
