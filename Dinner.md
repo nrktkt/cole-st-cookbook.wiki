@@ -3,6 +3,7 @@
 # Before
 # With
 # Main
+* [Cowboy Chili](Cowboy-Chili)
 * [The Crunchwrap Supreme](The-Crunchwrap-Supreme)
 * [Honey Curried Chicken](Honey-Curried-Chicken)
 * [Shepherd's Pie](Shepherd's-Pie)
