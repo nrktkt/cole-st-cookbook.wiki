@@ -1,4 +1,4 @@
-* 1½ lbs ground beef
+* 1½ lbs beef top round or chuck roast
 * 1/2 onion, diced
 * 3 garlic cloves, minced
 * 3 tbsp chili powder
@@ -10,6 +10,7 @@
 * 1 habanero pepper
 * some vinegar
 ---
-1. Mix everything but the masa harina in a pot with some water and simmer for at least 30 minutes
-2. Add random stuff to taste
-3. Take off of heat and add masa harina as needed to thicken
+1. Cut beef into 1" cubes
+2. Mix everything but the masa harina in a pot with some water and simmer for at least 30 minutes
+3. Add random stuff to taste
+4. Take off of heat and add masa harina as needed to thicken
