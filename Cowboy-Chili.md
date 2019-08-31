@@ -11,7 +11,7 @@
 * some vinegar
 ---
 1. Cut beef into 1" cubes
-2. Mix everything but the masa harina in a pot with some water and simmer for at least 30 minutes
-    * add water as needed
+2. Brown beef and soften onions in the bottom of a pot
+2. Mix in everything but the masa harina with some water and simmer for at least 30 minutes
 3. Add random stuff to taste
 4. Take off of heat and add masa harina as needed to thicken
