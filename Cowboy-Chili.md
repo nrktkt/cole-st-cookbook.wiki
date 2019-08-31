@@ -12,5 +12,6 @@
 ---
 1. Cut beef into 1" cubes
 2. Mix everything but the masa harina in a pot with some water and simmer for at least 30 minutes
+    * add water as needed
 3. Add random stuff to taste
 4. Take off of heat and add masa harina as needed to thicken
