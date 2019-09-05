@@ -12,6 +12,9 @@
 ---
 1. Cut beef into 1" cubes
 2. Brown beef and soften onions in the bottom of a pot
-2. Mix in everything but the masa harina with some water and simmer for at least 30 minutes
+2. Mix in everything but the masa harina with some water and simmer until the cubes can be pulled apart.
 3. Add random stuff to taste
+    * Bone suckin' sauce
+    * Crystal hot sauce 
+    * Worcestershire sauce
 4. Take off of heat and add masa harina as needed to thicken
