@@ -1,0 +1,18 @@
+* 2oz bourbon or rye whiskey
+* 1/2oz simple syrup
+* 2-3 dashes bitters
+
+---
+
+1. Combine ingredients and stir with ice
+2. Strain
+3. Serve with a large piece of clear ice in a rocks glass
+
+---
+
+### Pairings
+
+* Stolen Whiskey 11yr & Fee Brothers Cherry Bitters
+* Four Roses Kentucky Straight Bourbon & Fee Brothers Aromatic Bitters
+* Larceny Bourbon & Bittermilk
+  * Use Bittermilk in place of simple syrup
