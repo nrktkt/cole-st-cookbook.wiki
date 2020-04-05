@@ -4,6 +4,6 @@
 
 ---
 
-1. shake
-2. strain
-3. serve with a couple cubes from the shaker
+1. Shake
+2. Strain
+3. Serve with a couple cubes from the shaker
