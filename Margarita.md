@@ -5,6 +5,6 @@
 
 ---
 
-1. shake
-2. strain
-3. serve with rocks from shaker, in a margarita glass with salted rim, garnish with lime wedge
+1. Shake
+2. Strain
+3. Serve with rocks from shaker, in a margarita glass with salted rim, garnish with lime wedge
