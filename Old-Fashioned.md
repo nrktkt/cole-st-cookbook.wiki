@@ -14,5 +14,5 @@
 
 * Stolen Whiskey 11yr & Fee Brothers Cherry Bitters
 * Four Roses Kentucky Straight Bourbon & Fee Brothers Aromatic Bitters
-* Larceny Bourbon & Bittermilk
+* Larceny Bourbon & Bittermilk no. 1
   * Use Bittermilk in place of simple syrup
