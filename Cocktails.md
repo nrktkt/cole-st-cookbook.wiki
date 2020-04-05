@@ -2,8 +2,8 @@
 ### Spirit, Sugar, Bitters, Water
 # Sours
 ### Citrus Centric
-* [Daiquiri](https://github.com/kag0/cole-st-cookbook/wiki/Daiquiri)
-* [Gimlet](https://github.com/kag0/cole-st-cookbook/wiki/Gimlet)
+* [Daiquiri](Daiquiri)
+* [Gimlet](Gimlet)
 * [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
