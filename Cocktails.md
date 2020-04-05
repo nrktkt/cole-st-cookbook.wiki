@@ -1,5 +1,6 @@
 # Ancestrals
 ### Spirit, Sugar, Bitters, Water
+* [Old Fashioned](Old Fashioned)
 # Sours
 ### Citrus Centric
 * [Daiquiri](Daiquiri)
