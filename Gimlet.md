@@ -1,5 +1,5 @@
 * 2oz gin
-* 1/2oz simple syrup
-* Juice from 1/2 lime (or whole lime, to taste)
+* 3/4oz triple sec
+* 3/4oz lime juice
 
 Shake with ice, strain, and serve up or with giant ice.
