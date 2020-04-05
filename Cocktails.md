@@ -4,6 +4,7 @@
 ### Citrus Centric
 * [Daiquiri](Daiquiri)
 * [Gimlet](Gimlet)
+* [Margarita](Margarita)
 * [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
