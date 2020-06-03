@@ -36,3 +36,6 @@
 * 108g cinnamon syrup
 * 46g amaro
 * 46.5g lime juice
+
+---
+Adapted from "The Aviary Cocktail Book" - 2018 The Alinea Group 
