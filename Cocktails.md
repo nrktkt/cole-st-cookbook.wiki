@@ -16,6 +16,7 @@
 ### Also sparkling wine (Italy can come too)
 # Highballs, Collinses, and Fizzes
 ### - booze - and - carbonated not booze -
+* [Argentinian Soda Jerk](Argentinian-Soda-Jerk)
 * [Cuba Libre](Cuba-Libre)
 * [Long Island Iced Tea](https://github.com/kag0/cole-st-cookbook/wiki/Long-Island-Iced-Tea)
 * [Pimm's Cup](https://github.com/kag0/cole-st-cookbook/wiki/Pimm's-Cup)
