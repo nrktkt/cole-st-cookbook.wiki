@@ -1,6 +1,6 @@
-* 2pt (1 oz) lemon juice
-* 3pt (1.5 oz) bourbon or rye whiskey
-* 1/2pt (.5 oz) simple syrup
+* 2pt (1oz) lemon juice
+* 3pt (1½oz) bourbon or rye whiskey
+* ½pt (¼ oz) simple syrup
 * 1 egg white
 
 1. Combine all with cubed ice in shaker
