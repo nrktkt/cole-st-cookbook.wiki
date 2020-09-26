@@ -1,17 +1,17 @@
 # Ancestrals
 ### Spirit, Sugar, Bitters, Water
-* [Old Fashioned](Old%20Fashioned)
+* [**Old Fashioned**](Old%20Fashioned)
 # Sours
 ### Citrus Centric
-* [Daiquiri](Daiquiri)
+* [**Daiquiri**](Daiquiri)
 * [Gimlet](Gimlet)
-* [Margarita](Margarita)
+* [**Margarita**](Margarita)
 * [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
-* [Manhattan](Manhattan)
+* [**Manhattan**](Manhattan)
 * [Martinez](https://github.com/kag0/cole-st-cookbook/wiki/Martinez)
-* [Negroni](Negroni)
+* [**Negroni**](Negroni)
 * [White Negroni](White-Negroni)
 # Duos and Trios
 ### Liqueur Centric
@@ -35,3 +35,5 @@
 # Tropical
 # Punch
 # Other
+
+**Essentials** in bold
