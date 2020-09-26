@@ -1,5 +1,5 @@
 * 2oz bourbon or rye whiskey
-* 1/2oz simple syrup
+* ½oz simple syrup
 * 2-3 dashes bitters
 
 ---
