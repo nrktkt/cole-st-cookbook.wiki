@@ -11,6 +11,7 @@
 ### Alcohol, mixed with Less-Strong Alcohol 
 * [Manhattan](Manhattan)
 * [Martinez](https://github.com/kag0/cole-st-cookbook/wiki/Martinez)
+* [Negroni](Negroni)
 # Duos and Trios
 ### Liqueur Centric
 # Champagne
