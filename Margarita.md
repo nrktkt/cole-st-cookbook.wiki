@@ -1,7 +1,7 @@
 * 2oz tequila
-* 3/4oz lime juice
-* 3/4oz triple sec
-* 3/4oz simple syrup (optional)
+* ¾oz lime juice
+* ¾oz triple sec
+* ¾oz simple syrup (optional)
 
 ---
 
