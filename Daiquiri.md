@@ -1,6 +1,6 @@
 * 2oz light rum
-* 3/4oz lime juice
-* 3/4oz simple syrup
+* ¾oz lime juice
+* ¾oz simple syrup
 
 ---
 
