@@ -1,6 +1,6 @@
 Julie's recipe via Emily
 
-* 1 cup margarine
+* 1 cup margarine (Emily suggests to substitute with butter)
 * 1 cup brown sugar
 * 1 cup white sugar
 * 2 eggs
