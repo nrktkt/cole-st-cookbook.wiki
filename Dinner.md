@@ -1,4 +1,5 @@
 # Outside
+* [Chocolate Chip Cookies](Chocolate-Chip-Cookies)
 * [Guacamole](Guacamole)
 * Queso
 # Before
