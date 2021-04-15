@@ -1,26 +1,26 @@
 # Ancestrals
 ### Spirit, Sugar, Bitters, Water
-* [**Old Fashioned**](Old%20Fashioned)
+* [**Old Fashioned**](../Old%20Fashioned)
 # Sours
 ### Citrus Centric
-* [**Daiquiri**](Daiquiri)
+* [**Daiquiri**](../Daiquiri)
 * [Gimlet](Gimlet)
-* [**Margarita**](Margarita)
+* [**Margarita**](../Margarita)
 * [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
-* [**Manhattan**](Manhattan)
+* [**Manhattan**](../Manhattan)
 * [Martinez](https://github.com/kag0/cole-st-cookbook/wiki/Martinez)
-* [**Negroni**](Negroni)
-* [White Negroni](White-Negroni)
+* [**Negroni**](../Negroni)
+* [White Negroni](../White-Negroni)
 # Duos and Trios
 ### Liqueur Centric
 # Champagne
 ### Also sparkling wine (Italy can come too)
 # Highballs, Collinses, and Fizzes
 ### - booze - and - carbonated not booze -
-* [Argentinian Soda Jerk](Argentinian-Soda-Jerk)
-* [Cuba Libre](Cuba-Libre)
+* [Argentinian Soda Jerk](../Argentinian-Soda-Jerk)
+* [Cuba Libre](../Cuba-Libre)
 * [Long Island Iced Tea](https://github.com/kag0/cole-st-cookbook/wiki/Long-Island-Iced-Tea)
 * [Pimm's Cup](https://github.com/kag0/cole-st-cookbook/wiki/Pimm's-Cup)
 # Juleps and Smashes
@@ -33,6 +33,7 @@
 # Pousse
 ### Layered Up
 # Tropical
+* [Painkiller](../Painkiller)
 # Punch
 # Other
 
