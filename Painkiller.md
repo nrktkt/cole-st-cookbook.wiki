@@ -1,3 +1,5 @@
+A staple of the COVID-19 Tahoe house from Ali.
+
 * 1oz cream of coconut
 * 2oz light rum
 * 4oz pineapple juice
