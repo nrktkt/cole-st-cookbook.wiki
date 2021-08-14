@@ -16,3 +16,4 @@
 * Four Roses Kentucky Straight Bourbon & Fee Brothers Aromatic Bitters
 * Larceny Bourbon & Bittermilk no. 1
   * Use Bittermilk in place of simple syrup
+* Kirkland Small Batch Kentucky Bourbon by Barton 1792
