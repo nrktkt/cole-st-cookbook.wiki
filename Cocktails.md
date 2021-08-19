@@ -3,7 +3,7 @@
 * [**Old Fashioned**](Old%20Fashioned)
 # Sours
 ### Citrus Centric
-* [Amaro Sour](Amaro Sour)
+* [Amaro Sour](Amaro-Sour)
 * [**Daiquiri**](Daiquiri)
 * [Gimlet](Gimlet)
 * [**Margarita**](Margarita)
