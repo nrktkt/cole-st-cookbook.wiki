@@ -1,7 +1,9 @@
 * 1½ lbs beef top round or chuck roast
 * 1/2 onion, diced
 * 3 garlic cloves, minced
-* 3 tbsp chili powder
+* 1 tbsp powdered cayenne
+* 1 tbsp powdered ancho
+* 1 tbsp powdered paprika
 * 1 tsp cumin
 * 1 tsp salt
 * 1/2 tsp black pepper
@@ -18,3 +20,5 @@
     * Crystal hot sauce 
     * Worcestershire sauce
 4. Take off of heat and add masa harina as needed to thicken
+---
+For additional heat, add fresh peppers rather than powdered. 
