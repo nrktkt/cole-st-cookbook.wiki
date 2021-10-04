@@ -10,7 +10,7 @@
 * 3 tbsp masa harina
 * 1 serrano pepper
 * 1 habanero pepper
-* some vinegar
+* some apple cider vinegar
 ---
 1. Cut beef into 1" cubes
 2. Brown beef and soften onions in the bottom of a pot
