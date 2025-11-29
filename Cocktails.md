@@ -7,11 +7,12 @@
 * [**Daiquiri**](Daiquiri)
 * [Gimlet](Gimlet)
 * [**Margarita**](Margarita)
-* [Whiskey Sour](https://github.com/kag0/cole-st-cookbook/wiki/Whiskey-Sour) 
+* [Thanksgiving Cranberry](Thanksgiving-Cranberry)
+* [Whiskey Sour](Whiskey-Sour) 
 # Spirit-Forward
 ### Alcohol, mixed with Less-Strong Alcohol 
 * [**Manhattan**](Manhattan)
-* [Martinez](https://github.com/kag0/cole-st-cookbook/wiki/Martinez)
+* [Martinez](Martinez)
 * [**Negroni**](Negroni)
 * [White Negroni](White-Negroni)
 # Duos and Trios
@@ -22,13 +23,13 @@
 ### - booze - and - carbonated not booze -
 * [Argentinian Soda Jerk](Argentinian-Soda-Jerk)
 * [Cuba Libre](Cuba-Libre)
-* [Long Island Iced Tea](https://github.com/kag0/cole-st-cookbook/wiki/Long-Island-Iced-Tea)
-* [Pimm's Cup](https://github.com/kag0/cole-st-cookbook/wiki/Pimm's-Cup)
+* [Long Island Iced Tea](Long-Island-Iced-Tea)
+* [Pimm's Cup](Pimm's-Cup)
 # Juleps and Smashes
 ### Minty, Ice-y Booze
-* [Citrus Marmalade Mule](https://github.com/kag0/cole-st-cookbook/wiki/Citrus-Marmalade-Mule)
+* [Citrus Marmalade Mule](Citrus-Marmalade-Mule)
 # Hot
-* [Hot Buttered Rum](https://github.com/kag0/cole-st-cookbook/wiki/Traditional-Hot-Buttered-Rum)
+* [Hot Buttered Rum](Traditional-Hot-Buttered-Rum)
 # Flips and Nogs
 ### The Yolk Too
 # Pousse
